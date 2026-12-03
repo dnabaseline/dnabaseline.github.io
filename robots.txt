@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baseline.pk/sitemap.xml
-
+Sitemap: https://dnabaseline.com/sitemap.xml
