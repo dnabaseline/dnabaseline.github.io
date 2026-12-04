@@ -1,6 +1,6 @@
 # Baseline — Genomics for a Healthier Tomorrow
 
-The official static website for **Baseline Genomics** (`dnabaseline.com`), built out of the Precision Medicine Lab (PML) and Project MOCCA heritage in Peshawar, Pakistan.
+The official static website for **Baseline Genomics** (`dnabaseline.com`), an independent clinical genomics service in Peshawar, Pakistan built by scientists behind the country's first precision medicine pilot.
 
 Designed to be approachable, clear, accessible, and fast:
 - **Hybrid Clinical Model**: Counselling, sample collection, DNA isolation, bioinformatics, variant interpretation, and clinical reporting are handled in-house in Peshawar; raw DNA sequencing is performed through vetted international partners under de-identified barcodes so patient clinical records never leave our team.
