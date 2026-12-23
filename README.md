@@ -32,7 +32,7 @@ website/
 ## Endpoints & Configuration
 
 - **Domain**: `https://dnabaseline.com`
-- **WhatsApp**: `+92 333 5553255` (`https://wa.me/923335553255`)
+- **WhatsApp**: `+92 335 5730725` (`https://wa.me/923355730725`)
 - **Email**: `info@dnabaseline.com`
 - **Instagram**: `https://www.instagram.com/dnabaseline/`
 - **Contact Form**: Formspree (`https://formspree.io/f/mdeevkrj`) submitted inline via `fetch()` without leaving the page.

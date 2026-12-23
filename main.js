@@ -263,7 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const action = form.getAttribute('action') || '';
 
       if (action.includes('your-form-id')) {
-        showFeedback('is-error', 'Form endpoint not configured yet. Please chat on WhatsApp (+92 333 5553255) or email <a href="mailto:info@dnabaseline.com">info@dnabaseline.com</a>.');
+        showFeedback('is-error', 'Form endpoint not configured yet. Please chat on WhatsApp (+92 335 5730725) or email <a href="mailto:info@dnabaseline.com">info@dnabaseline.com</a>.');
         return;
       }
 
@@ -284,18 +284,18 @@ document.addEventListener('DOMContentLoaded', () => {
           form.reset();
           showFeedback(
             'is-success',
-            '<strong>Request received.</strong> Thank you for reaching out—our clinical coordinator in Peshawar will follow up shortly. For urgent questions, message us on <a href="https://wa.me/923335553255" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp</a>.'
+            '<strong>Request received.</strong> Thank you for reaching out—our clinical coordinator in Peshawar will follow up shortly. For urgent questions, message us on <a href="https://wa.me/923355730725" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp</a>.'
           );
         } else {
           showFeedback(
             'is-error',
-            'We could not submit the form right now. Please message us directly on <a href="https://wa.me/923335553255" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp (+92 333 5553255)</a> or email <a href="mailto:info@dnabaseline.com" style="text-decoration: underline; color: inherit;">info@dnabaseline.com</a>.'
+            'We could not submit the form right now. Please message us directly on <a href="https://wa.me/923355730725" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp (+92 335 5730725)</a> or email <a href="mailto:info@dnabaseline.com" style="text-decoration: underline; color: inherit;">info@dnabaseline.com</a>.'
           );
         }
       } catch (err) {
         showFeedback(
           'is-error',
-          'Network error while sending your request. Please check your connection or contact us on <a href="https://wa.me/923335553255" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp (+92 333 5553255)</a>.'
+          'Network error while sending your request. Please check your connection or contact us on <a href="https://wa.me/923355730725" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">WhatsApp (+92 335 5730725)</a>.'
         );
       } finally {
         if (submitBtn) {
